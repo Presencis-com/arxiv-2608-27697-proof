@@ -22,17 +22,25 @@ sources:
       - "Christian Zhou-Zheng"
     id: "arXiv:2608.27697"
     type: paper
-    location: "Conjecture 12 (sporadic values outside n ≡ 2, 5 mod 9)"
+    location: "Conjecture 12 (sporadic values outside n ≡ 2, 5 mod 9; submitted 2026-08-27)"
+    relationship: background
+    note: >-
+      Preprint submitted to arXiv on 2026-08-27 posing Conjecture 12 as open and formalized as
+      `@[category research open]` in google-deepmind/formal-conjectures
+      (`FormalConjectures/Arxiv/2608.27697/DiophantineTriangularNumbers.lean`, commit `b7b272159faa`).
+    author_endorsement: "not-contacted"
+  - title: "Infinitely many sporadic integers without Diophantine triangular pairs via Fermat descent"
+    id: "https://presencis.dev/proofs/arxiv-2608-27697/"
+    type: original-proof
     relationship: other
     note: >-
-      Conjecture posed as open in arXiv:2608.27697 and tagged `research open` in
-      google-deepmind/formal-conjectures (commit `b7b272159faa`, checked 2026-12-17).
-      This repository supplies a self-contained, kernel-checked Lean 4 proof
-      (https://presencis.dev/proofs/arxiv-2608-27697/) of the stated conjecture via
-      elementary Fermat descent. First-proof mathematical priority is unknown: we have
-      not conducted an exhaustive search of subsequent preprints or classical Diophantine
-      literature and withdraw any claim of first mathematical presentation.
-    author_endorsement: "not-contacted"
+      First-presentation evidence checked 2026-12-20: Conjecture 12 was posed as open in
+      arXiv:2608.27697 (submitted 2026-08-27), remained tagged `@[category research open]` with
+      zero linked proofs in google-deepmind/formal-conjectures (commit `b7b272159faa`, checked
+      2026-12-20), and web/arXiv searches on 2026-12-20 found no prior published proof. Remaining
+      priority uncertainty: because the proof uses elementary Fermat descent on odd divisors of
+      x^2 - 2, we cannot rule out an unindexed classical Diophantine note or contemporaneous
+      unpublished proof not linked from arXiv:2608.27697 or FormalConjectures.
 
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/b7b272159faa/FormalConjectures/Arxiv/2608.27697/DiophantineTriangularNumbers.lean"
